@@ -1,0 +1,87 @@
+{
+  "title": "Maiale al Latte — Pork Loin Braised in Milk with Sage & Lemon",
+  "description": "Italian classic: lean pork loin braised slowly in milk, which turns into a golden, nutty sage-and-lemon sauce. Soft polenta and green beans on night 1, tagliatelle with rucola on night 2.",
+  "planned": "2026-11-30",
+  "cooked": null,
+  "totalMinutes": 135,
+  "tags": [
+    "pork",
+    "oven",
+    "slow",
+    "cook-once-eat-twice",
+    "italian"
+  ],
+  "macros": {
+    "matthias": {
+      "kcal": 965,
+      "protein": 94,
+      "carbs": 63,
+      "fat": 36
+    },
+    "partner": {
+      "kcal": 590,
+      "protein": 60,
+      "carbs": 32,
+      "fat": 23
+    }
+  },
+  "ingredients": [
+    { "name": "Boneless pork loin (karaj), in 1–2 pieces, tied", "amount": "1200 g" },
+    { "name": "Salt", "amount": "1.5 tsp" },
+    { "name": "Olive oil", "amount": "1 tbsp" },
+    { "name": "Butter", "amount": "15 g" },
+    { "name": "Garlic clove, whole, peeled", "amount": "1" },
+    { "name": "Fresh sage leaves", "amount": "10" },
+    { "name": "Lemon, zest peeled in strips (juice for night 2)", "amount": "1" },
+    { "name": "Bay leaf", "amount": "1" },
+    { "name": "Semi-skimmed milk (1.5%), warmed", "amount": "750 ml" },
+    { "name": "Night 1 — quick polenta", "amount": "85 g" },
+    { "name": "Night 1 — parmesan, grated (Matthias)", "amount": "10 g" },
+    { "name": "Night 1 — green beans", "amount": "250 g" },
+    { "name": "Night 2 — tagliatelle, dry", "amount": "115 g" },
+    { "name": "Night 2 — rucola", "amount": "60 g" }
+  ],
+  "steps": [
+    {
+      "title": "Heat oven to 150°C",
+      "minutes": 2,
+      "text": "Heat the oven to 150°C. Season the pork all over with the salt and black pepper."
+    },
+    {
+      "title": "Brown the pork",
+      "minutes": 10,
+      "text": "In a casserole just big enough for the pork, brown it on all sides in the olive oil and butter over medium-high heat, 10 min."
+    },
+    {
+      "title": "Aromatics",
+      "minutes": 1,
+      "text": "Add the garlic, sage, lemon zest strips and bay leaf and let them sizzle 1 min."
+    },
+    {
+      "title": "Add the milk",
+      "minutes": 3,
+      "text": "Pour in the warmed milk and bring to a gentle simmer."
+    },
+    {
+      "title": "Braise — 1 h 45 min, lid ajar",
+      "minutes": 105,
+      "text": "Lid slightly ajar, braise in the oven 1 h 45 min, turning the pork every 35 min. The milk curdles into golden clumps — that's normal and becomes the sauce. Keep it gentle; a hard boil dries the loin."
+    },
+    {
+      "title": "Rest and blend the sauce",
+      "minutes": 10,
+      "text": "Lift out the pork and rest under foil 10 min. Remove the bay, lemon strips and garlic, then blitz the sauce smooth with a stick blender (30 s). Reduce on the hob 5 min if thin."
+    },
+    {
+      "title": "Night 1: polenta, beans and serve",
+      "minutes": 6,
+      "text": "Whisk the polenta into 340 ml boiling salted water and stir 5 min. Steam the green beans 6 min. Slice half the pork (refrigerate the rest in half the sauce). Matthias: ~250 g cooked pork, 60 g dry polenta with the parmesan, 150 g beans. Nyuszika: ~170 g pork, 25 g polenta, 100 g beans. Spoon the sauce over."
+    },
+    {
+      "title": "Night 2: tagliatelle",
+      "minutes": 10,
+      "text": "Cook the tagliatelle per the packet (about 8 min). Warm the sliced pork gently in its sauce 5 min without boiling. Toss the pasta through the sauce, top with rucola and a squeeze of lemon. Pasta 80 g dry Matthias / 35 g Nyuszika."
+    }
+  ],
+  "notes": "Macros shown are night 1. Night 2: Matthias ~960 kcal, 94 g protein, 69 g carbs, 33 g fat; Nyuszika ~600 kcal, 61 g protein, 33 g carbs, 23 g fat. No protein bridge needed."
+}

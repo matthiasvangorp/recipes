@@ -1,0 +1,100 @@
+{
+  "title": "Soy, Ginger & Star Anise Braised Turkey with Soy Eggs & Sesame Red Cabbage Slaw",
+  "description": "Chinese red-braise style: turkey thighs slowly cooked in soy, ginger, honey and warm spices with mushrooms. Jasmine rice on night 1, rice noodles on night 2, both with a quick sesame red cabbage slaw.",
+  "planned": "2026-11-30",
+  "cooked": null,
+  "totalMinutes": 140,
+  "tags": [
+    "turkey",
+    "oven",
+    "slow",
+    "cook-once-eat-twice",
+    "asian"
+  ],
+  "macros": {
+    "matthias": {
+      "kcal": 1025,
+      "protein": 89,
+      "carbs": 82,
+      "fat": 33
+    },
+    "partner": {
+      "kcal": 605,
+      "protein": 55,
+      "carbs": 45,
+      "fat": 20
+    }
+  },
+  "ingredients": [
+    { "name": "Skinless turkey thigh fillet (pulyka felsőcomb filé), 5 cm chunks", "amount": "1200 g" },
+    { "name": "Neutral oil", "amount": "1 tbsp" },
+    { "name": "Fresh ginger, sliced into coins", "amount": "40 g" },
+    { "name": "Spring onions (whites in 4 cm pieces, greens sliced)", "amount": "6" },
+    { "name": "Garlic clove, smashed", "amount": "1" },
+    { "name": "Star anise", "amount": "2" },
+    { "name": "Cinnamon stick", "amount": "1" },
+    { "name": "Dried chilli", "amount": "1" },
+    { "name": "Shaoxing wine or dry sherry", "amount": "80 ml" },
+    { "name": "Soy sauce", "amount": "60 ml" },
+    { "name": "Honey", "amount": "1.5 tbsp" },
+    { "name": "Water", "amount": "400 ml" },
+    { "name": "Shiitake or brown mushrooms (barna csiperke), halved", "amount": "300 g" },
+    { "name": "Eggs (Matthias, one per night)", "amount": "2" },
+    { "name": "Cornflour", "amount": "1 tbsp" },
+    { "name": "Rice vinegar (sauce)", "amount": "1 tbsp" },
+    { "name": "Toasted sesame oil (sauce)", "amount": "1 tbsp" },
+    { "name": "Red cabbage, finely shredded (slaw)", "amount": "400 g" },
+    { "name": "Rice vinegar (slaw)", "amount": "2 tbsp" },
+    { "name": "Toasted sesame oil (slaw)", "amount": "2 tsp" },
+    { "name": "Night 1 — jasmine rice, uncooked", "amount": "120 g" },
+    { "name": "Night 2 — wide rice noodles, dry", "amount": "110 g" }
+  ],
+  "steps": [
+    {
+      "title": "Heat oven to 160°C",
+      "minutes": 2,
+      "text": "Heat the oven to 160°C and pat the turkey dry."
+    },
+    {
+      "title": "Brown the turkey",
+      "minutes": 8,
+      "text": "Brown the turkey in 2 batches in the neutral oil over high heat, about 4 min per batch. Set aside."
+    },
+    {
+      "title": "Fry the aromatics",
+      "minutes": 2,
+      "text": "Fry the ginger, spring onion whites, garlic, star anise, cinnamon and dried chilli for 2 min."
+    },
+    {
+      "title": "Build the braise",
+      "minutes": 2,
+      "text": "Add the Shaoxing wine and bubble 1 min, then stir in the soy sauce, honey, water and mushrooms. Return the turkey and bring to a simmer."
+    },
+    {
+      "title": "Braise — 1 h 30 min lid on",
+      "minutes": 90,
+      "text": "Cover and braise in the oven 1 h 30 min. Meanwhile boil the eggs 7 min, cool in cold water and peel."
+    },
+    {
+      "title": "Add eggs, lid off — 30 min",
+      "minutes": 30,
+      "text": "Nestle the eggs into the sauce and return to the oven uncovered for 30 min, turning the eggs once."
+    },
+    {
+      "title": "Thicken the sauce",
+      "minutes": 2,
+      "text": "Remove the star anise, cinnamon, chilli and ginger coins. On the hob, stir in the cornflour mixed with 2 tbsp cold water and simmer 2 min, then add 1 tbsp rice vinegar and 1 tbsp sesame oil."
+    },
+    {
+      "title": "Night 1: slaw, rice and serve",
+      "minutes": 17,
+      "text": "Toss 200 g red cabbage with 1 tbsp rice vinegar, 1 tsp sesame oil, salt and half the spring onion greens; leave 15 min to soften. Rinse the rice, add 180 ml water, boil, cover and cook on the lowest heat 12 min, rest 5 min. Split the braise in half (one egg each half) and refrigerate one half. Matthias: 80 g dry rice, the egg, larger share, 120 g slaw. Nyuszika: 40 g dry rice, 80 g slaw."
+    },
+    {
+      "title": "Night 2: noodles and slaw",
+      "minutes": 15,
+      "text": "Make the remaining slaw as on night 1. Reheat the braise on the hob 10 min. Cook the noodles per the packet (about 6 min) and toss through the sauce. Matthias: 75 g dry noodles, the egg, 120 g slaw. Nyuszika: 35 g noodles, 80 g slaw."
+    }
+  ],
+  "notes": "Macros shown are night 1. Night 2: Matthias ~1,010 kcal, 88 g protein, 78 g carbs, 33 g fat; Nyuszika ~600 kcal, 54 g protein, 41 g carbs, 20 g fat. The soy egg is Matthias's protein bridge. Kifli swap: brown mushrooms for shiitake; skinless chicken thigh fillets for turkey (braise 1 h 15 min before adding eggs)."
+}

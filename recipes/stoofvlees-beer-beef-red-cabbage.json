@@ -1,0 +1,100 @@
+{
+  "title": "Stoofvlees — Belgian Beef & Dark Beer Stew with Oven Red Cabbage & Apple",
+  "description": "Carbonnade flamande: beef chuck braised 3 hours in dark Belgian beer with caramelised onions and a mustard-spread slice of bread, served with Flemish red cabbage and apple baked alongside. Oven wedges on night 1, boiled potatoes on night 2.",
+  "planned": "2026-11-30",
+  "cooked": null,
+  "totalMinutes": 225,
+  "tags": [
+    "beef",
+    "oven",
+    "slow",
+    "cook-once-eat-twice",
+    "belgian"
+  ],
+  "macros": {
+    "matthias": {
+      "kcal": 1030,
+      "protein": 90,
+      "carbs": 55,
+      "fat": 39
+    },
+    "partner": {
+      "kcal": 600,
+      "protein": 51,
+      "carbs": 30,
+      "fat": 23
+    }
+  },
+  "ingredients": [
+    { "name": "Beef chuck (marhalapocka), trimmed, 4 cm cubes", "amount": "1300 g" },
+    { "name": "Plain flour", "amount": "1 tbsp" },
+    { "name": "Sunflower oil", "amount": "1 tbsp" },
+    { "name": "Butter", "amount": "15 g" },
+    { "name": "Onions, thinly sliced", "amount": "600 g" },
+    { "name": "Dark Belgian beer (Leffe Brune, Chimay Bleue or similar)", "amount": "330 ml" },
+    { "name": "Beef stock", "amount": "200 ml" },
+    { "name": "Dark brown sugar", "amount": "1 tbsp" },
+    { "name": "Cider vinegar (stew)", "amount": "1 tbsp" },
+    { "name": "Fresh thyme sprigs", "amount": "4" },
+    { "name": "Bay leaves (stew)", "amount": "2" },
+    { "name": "Slice of brown bread or peperkoek (~35 g)", "amount": "1" },
+    { "name": "Dijon mustard", "amount": "1 tbsp" },
+    { "name": "Salt", "amount": "1.5 tsp" },
+    { "name": "Red cabbage, finely shredded", "amount": "600 g" },
+    { "name": "Apple, peeled and diced", "amount": "1" },
+    { "name": "Cider vinegar (cabbage)", "amount": "2 tbsp" },
+    { "name": "Sugar (cabbage)", "amount": "1 tsp" },
+    { "name": "Cloves", "amount": "3" },
+    { "name": "Bay leaf (cabbage)", "amount": "1" },
+    { "name": "Night 1 — potatoes for wedges (Matthias)", "amount": "120 g" },
+    { "name": "Night 2 — potatoes for boiling (Matthias)", "amount": "120 g" }
+  ],
+  "steps": [
+    {
+      "title": "Heat oven and season beef",
+      "minutes": 5,
+      "text": "Heat the oven to 150°C. Toss the beef with the flour, salt and black pepper."
+    },
+    {
+      "title": "Brown the beef in batches",
+      "minutes": 10,
+      "text": "Brown the beef in 2–3 batches in the sunflower oil over high heat in a lidded casserole, about 3 min per batch. Set aside."
+    },
+    {
+      "title": "Caramelise the onions",
+      "minutes": 15,
+      "text": "Lower to medium, add the butter and onions and cook 15 min until deep golden, scraping up the browned bits."
+    },
+    {
+      "title": "Build the stew",
+      "minutes": 5,
+      "text": "Return the beef. Add the beer, stock, brown sugar, 1 tbsp cider vinegar, thyme and 2 bay leaves. Spread the mustard on the bread and lay it on top, mustard side down. Bring to a simmer, 5 min."
+    },
+    {
+      "title": "Start the red cabbage",
+      "minutes": 5,
+      "text": "In a lidded oven dish mix the red cabbage, apple, 2 tbsp cider vinegar, 1 tsp sugar, cloves, 1 bay leaf, a pinch of salt and 50 ml water."
+    },
+    {
+      "title": "Braise — 3 h (cabbage 2 h 30 min)",
+      "minutes": 180,
+      "text": "Lid on, put the stew in the oven for 3 hours, stirring at 1.5 h — the bread dissolves and thickens the sauce. Add the covered cabbage dish 30 min in so it bakes 2 h 30 min, stirring once halfway."
+    },
+    {
+      "title": "Night 1: oven wedges — 30 min at 220°C",
+      "minutes": 30,
+      "text": "Take the stew and cabbage out (keep covered) and turn the oven up to 220°C. Cut Matthias's 120 g potatoes into wedges, toss with 1 tsp oil and salt, and roast 30 min, turning once."
+    },
+    {
+      "title": "Night 1: serve",
+      "minutes": null,
+      "text": "Remove the bay leaves and cloves. Split stew and cabbage in half and refrigerate one half. Serve stew 60/40 and cabbage ~60/40. Wedges for Matthias only — Nyuszika has the extra red cabbage instead."
+    },
+    {
+      "title": "Night 2: reheat and boil potatoes",
+      "minutes": 20,
+      "text": "Reheat stew and cabbage on the hob, about 15 min. Boil Matthias's 120 g potatoes 20 min. Serve as night 1."
+    }
+  ],
+  "notes": "Macros shown are night 1. Night 2: Matthias ~1,025 kcal, 91 g protein, 60 g carbs, 36 g fat; Nyuszika ~600 kcal, 52 g protein, 33 g carbs, 23 g fat. Cooked meat per night ≈ 420 g (Matthias ~265 g, Nyuszika ~155 g). No protein bridge needed. Freezes well. Kifli swap: beef shin (marhalábszár) works, allow 3.5 h."
+}
