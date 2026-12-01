@@ -2,7 +2,7 @@
   "title": "Soy, Ginger & Star Anise Braised Turkey with Soy Eggs & Sesame Red Cabbage Slaw",
   "description": "Chinese red-braise style: turkey thighs slowly cooked in soy, ginger, honey and warm spices with mushrooms. Jasmine rice on night 1, rice noodles on night 2, both with a quick sesame red cabbage slaw.",
   "planned": "2026-11-30",
-  "cooked": null,
+  "cooked": "2026-12-01",
   "totalMinutes": 140,
   "tags": [
     "turkey",
@@ -26,28 +26,94 @@
     }
   },
   "ingredients": [
-    { "name": "Skinless turkey thigh fillet (pulyka felsőcomb filé), 5 cm chunks", "amount": "1200 g" },
-    { "name": "Neutral oil", "amount": "1 tbsp" },
-    { "name": "Fresh ginger, sliced into coins", "amount": "40 g" },
-    { "name": "Spring onions (whites in 4 cm pieces, greens sliced)", "amount": "6" },
-    { "name": "Garlic clove, smashed", "amount": "1" },
-    { "name": "Star anise", "amount": "2" },
-    { "name": "Cinnamon stick", "amount": "1" },
-    { "name": "Dried chilli", "amount": "1" },
-    { "name": "Shaoxing wine or dry sherry", "amount": "80 ml" },
-    { "name": "Soy sauce", "amount": "60 ml" },
-    { "name": "Honey", "amount": "1.5 tbsp" },
-    { "name": "Water", "amount": "400 ml" },
-    { "name": "Shiitake or brown mushrooms (barna csiperke), halved", "amount": "300 g" },
-    { "name": "Eggs (Matthias, one per night)", "amount": "2" },
-    { "name": "Cornflour", "amount": "1 tbsp" },
-    { "name": "Rice vinegar (sauce)", "amount": "1 tbsp" },
-    { "name": "Toasted sesame oil (sauce)", "amount": "1 tbsp" },
-    { "name": "Red cabbage, finely shredded (slaw)", "amount": "400 g" },
-    { "name": "Rice vinegar (slaw)", "amount": "2 tbsp" },
-    { "name": "Toasted sesame oil (slaw)", "amount": "2 tsp" },
-    { "name": "Night 1 — jasmine rice, uncooked", "amount": "120 g" },
-    { "name": "Night 2 — wide rice noodles, dry", "amount": "110 g" }
+    {
+      "name": "Skinless turkey thigh fillet (pulyka felsőcomb filé), 5 cm chunks",
+      "amount": "1200 g"
+    },
+    {
+      "name": "Neutral oil",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Fresh ginger, sliced into coins",
+      "amount": "40 g"
+    },
+    {
+      "name": "Spring onions (whites in 4 cm pieces, greens sliced)",
+      "amount": "6"
+    },
+    {
+      "name": "Garlic clove, smashed",
+      "amount": "1"
+    },
+    {
+      "name": "Star anise",
+      "amount": "2"
+    },
+    {
+      "name": "Cinnamon stick",
+      "amount": "1"
+    },
+    {
+      "name": "Dried chilli",
+      "amount": "1"
+    },
+    {
+      "name": "Shaoxing wine or dry sherry",
+      "amount": "80 ml"
+    },
+    {
+      "name": "Soy sauce",
+      "amount": "60 ml"
+    },
+    {
+      "name": "Honey",
+      "amount": "1.5 tbsp"
+    },
+    {
+      "name": "Water",
+      "amount": "400 ml"
+    },
+    {
+      "name": "Shiitake or brown mushrooms (barna csiperke), halved",
+      "amount": "300 g"
+    },
+    {
+      "name": "Eggs (Matthias, one per night)",
+      "amount": "2"
+    },
+    {
+      "name": "Cornflour",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Rice vinegar (sauce)",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Toasted sesame oil (sauce)",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Red cabbage, finely shredded (slaw)",
+      "amount": "400 g"
+    },
+    {
+      "name": "Rice vinegar (slaw)",
+      "amount": "2 tbsp"
+    },
+    {
+      "name": "Toasted sesame oil (slaw)",
+      "amount": "2 tsp"
+    },
+    {
+      "name": "Night 1 — jasmine rice, uncooked",
+      "amount": "120 g"
+    },
+    {
+      "name": "Night 2 — wide rice noodles, dry",
+      "amount": "110 g"
+    }
   ],
   "steps": [
     {
