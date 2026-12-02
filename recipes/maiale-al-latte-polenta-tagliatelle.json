@@ -2,7 +2,7 @@
   "title": "Maiale al Latte — Pork Loin Braised in Milk with Sage & Lemon",
   "description": "Italian classic: lean pork loin braised slowly in milk, which turns into a golden, nutty sage-and-lemon sauce. Soft polenta and green beans on night 1, tagliatelle with rucola on night 2.",
   "planned": "2026-11-30",
-  "cooked": null,
+  "cooked": "2026-12-02",
   "totalMinutes": 135,
   "tags": [
     "pork",
@@ -26,20 +26,62 @@
     }
   },
   "ingredients": [
-    { "name": "Boneless pork loin (karaj), in 1–2 pieces, tied", "amount": "1200 g" },
-    { "name": "Salt", "amount": "1.5 tsp" },
-    { "name": "Olive oil", "amount": "1 tbsp" },
-    { "name": "Butter", "amount": "15 g" },
-    { "name": "Garlic clove, whole, peeled", "amount": "1" },
-    { "name": "Fresh sage leaves", "amount": "10" },
-    { "name": "Lemon, zest peeled in strips (juice for night 2)", "amount": "1" },
-    { "name": "Bay leaf", "amount": "1" },
-    { "name": "Semi-skimmed milk (1.5%), warmed", "amount": "750 ml" },
-    { "name": "Night 1 — quick polenta", "amount": "85 g" },
-    { "name": "Night 1 — parmesan, grated (Matthias)", "amount": "10 g" },
-    { "name": "Night 1 — green beans", "amount": "250 g" },
-    { "name": "Night 2 — tagliatelle, dry", "amount": "115 g" },
-    { "name": "Night 2 — rucola", "amount": "60 g" }
+    {
+      "name": "Boneless pork loin (karaj), in 1–2 pieces, tied",
+      "amount": "1200 g"
+    },
+    {
+      "name": "Salt",
+      "amount": "1.5 tsp"
+    },
+    {
+      "name": "Olive oil",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Butter",
+      "amount": "15 g"
+    },
+    {
+      "name": "Garlic clove, whole, peeled",
+      "amount": "1"
+    },
+    {
+      "name": "Fresh sage leaves",
+      "amount": "10"
+    },
+    {
+      "name": "Lemon, zest peeled in strips (juice for night 2)",
+      "amount": "1"
+    },
+    {
+      "name": "Bay leaf",
+      "amount": "1"
+    },
+    {
+      "name": "Semi-skimmed milk (1.5%), warmed",
+      "amount": "750 ml"
+    },
+    {
+      "name": "Night 1 — quick polenta",
+      "amount": "85 g"
+    },
+    {
+      "name": "Night 1 — parmesan, grated (Matthias)",
+      "amount": "10 g"
+    },
+    {
+      "name": "Night 1 — green beans",
+      "amount": "250 g"
+    },
+    {
+      "name": "Night 2 — tagliatelle, dry",
+      "amount": "115 g"
+    },
+    {
+      "name": "Night 2 — rucola",
+      "amount": "60 g"
+    }
   ],
   "steps": [
     {
