@@ -1,0 +1,80 @@
+{
+  "title": "Smooth Chicken, White Bean & Leek Soup",
+  "description": "A silky soup with nothing to chew, for the first two nights after dental surgery. Chicken thighs and breast are poached with leeks, potato and white beans, then blended completely smooth. Make it the day before and serve it lukewarm.",
+  "planned": "2026-12-11",
+  "cooked": null,
+  "totalMinutes": 75,
+  "tags": [
+    "chicken",
+    "soup",
+    "soft-food",
+    "make-ahead",
+    "cook-once-eat-twice"
+  ],
+  "macros": {
+    "matthias": {
+      "kcal": 965,
+      "protein": 96,
+      "carbs": 88,
+      "fat": 24
+    },
+    "partner": {
+      "kcal": 600,
+      "protein": 57,
+      "carbs": 56,
+      "fat": 16
+    }
+  },
+  "ingredients": [
+    { "name": "Chicken thighs, boneless and skinless (from the freezer, thawed overnight in the fridge)", "amount": "600 g" },
+    { "name": "Chicken breast", "amount": "400 g" },
+    { "name": "Leeks, white and light green parts, sliced and washed", "amount": "600 g" },
+    { "name": "Floury potatoes, peeled and diced", "amount": "400 g" },
+    { "name": "Onion, chopped", "amount": "150 g" },
+    { "name": "Carrot, sliced", "amount": "150 g" },
+    { "name": "Cannellini beans, drained (2 tins of 400 g)", "amount": "480 g" },
+    { "name": "Chicken stock", "amount": "1500 ml" },
+    { "name": "Butter", "amount": "10 g" },
+    { "name": "Olive oil", "amount": "1 tbsp" },
+    { "name": "Parmesan, finely grated", "amount": "40 g" },
+    { "name": "Fresh thyme sprigs", "amount": "4" },
+    { "name": "Bay leaf", "amount": "1" },
+    { "name": "Lemon juice", "amount": "1 tbsp" },
+    { "name": "Nutmeg, grated", "amount": "1/4 tsp" },
+    { "name": "Salt and white pepper", "amount": "to taste" },
+    { "name": "Skyr (Matthias only, 100 g per night)", "amount": "200 g" }
+  ],
+  "steps": [
+    {
+      "title": "Sweat the vegetables",
+      "minutes": 10,
+      "text": "Melt the butter with the olive oil in a large pot over medium-low heat. Add the leeks, onion and carrot with a pinch of salt and cook gently for 10 min, stirring now and then, until soft but not browned."
+    },
+    {
+      "title": "Add the stock, potatoes and beans",
+      "minutes": 5,
+      "text": "Add the potatoes, beans, stock, thyme sprigs and bay leaf, then bring to a boil."
+    },
+    {
+      "title": "Poach the chicken",
+      "minutes": 25,
+      "text": "Lower in the chicken thighs and breast whole. Turn the heat down to a bare simmer, cover and poach for 25 min, until the chicken is cooked through and the potatoes are very soft."
+    },
+    {
+      "title": "Blend completely smooth",
+      "minutes": 4,
+      "text": "Remove the thyme stalks and bay leaf. Cut the chicken into chunks and put it back in the pot. Blend with a stick blender for 3–4 min, or in batches in a stand blender, until there are no fibres or lumps left at all. Stir in the parmesan, nutmeg and lemon juice, then season with salt and white pepper. If it's too thick, add a splash of water."
+    },
+    {
+      "title": "Cool and portion",
+      "minutes": 30,
+      "text": "Cool for 30 min, then weigh all the soup (subtract the pot's own weight). Each night Matthias gets 30% of the total and Nyuszika 20%. Refrigerate in four containers. Keeps 3 days."
+    },
+    {
+      "title": "Reheat to lukewarm",
+      "minutes": 5,
+      "text": "Gently reheat one night's portions over low heat for about 5 min, until just warm and not hot, especially on surgery night. Stir 100 g skyr into Matthias's bowl."
+    }
+  ],
+  "notes": "Same macros on both nights. Matthias: 30% of the soup plus 100 g skyr. Nyuszika: 20% of the soup. No garlic. Blend longer than seems necessary, since any chicken fibres left will feel stringy. Kifli swap: butter beans or any white beans can replace cannellini."
+}
