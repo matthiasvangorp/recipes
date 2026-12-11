@@ -2,7 +2,7 @@
   "title": "Smooth Chicken, White Bean & Leek Soup",
   "description": "A silky soup with nothing to chew, for the first two nights after dental surgery. Chicken thighs and breast are poached with leeks, potato and white beans, then blended completely smooth. Make it the day before and serve it lukewarm.",
   "planned": "2026-12-11",
-  "cooked": null,
+  "cooked": "2026-12-11",
   "totalMinutes": 75,
   "tags": [
     "chicken",
@@ -26,23 +26,74 @@
     }
   },
   "ingredients": [
-    { "name": "Chicken thighs, boneless and skinless (from the freezer, thawed overnight in the fridge)", "amount": "600 g" },
-    { "name": "Chicken breast", "amount": "400 g" },
-    { "name": "Leeks, white and light green parts, sliced and washed", "amount": "600 g" },
-    { "name": "Floury potatoes, peeled and diced", "amount": "400 g" },
-    { "name": "Onion, chopped", "amount": "150 g" },
-    { "name": "Carrot, sliced", "amount": "150 g" },
-    { "name": "Cannellini beans, drained (2 tins of 400 g)", "amount": "480 g" },
-    { "name": "Chicken stock", "amount": "1500 ml" },
-    { "name": "Butter", "amount": "10 g" },
-    { "name": "Olive oil", "amount": "1 tbsp" },
-    { "name": "Parmesan, finely grated", "amount": "40 g" },
-    { "name": "Fresh thyme sprigs", "amount": "4" },
-    { "name": "Bay leaf", "amount": "1" },
-    { "name": "Lemon juice", "amount": "1 tbsp" },
-    { "name": "Nutmeg, grated", "amount": "1/4 tsp" },
-    { "name": "Salt and white pepper", "amount": "to taste" },
-    { "name": "Skyr (Matthias only, 100 g per night)", "amount": "200 g" }
+    {
+      "name": "Chicken thighs, boneless and skinless (from the freezer, thawed overnight in the fridge)",
+      "amount": "600 g"
+    },
+    {
+      "name": "Chicken breast",
+      "amount": "400 g"
+    },
+    {
+      "name": "Leeks, white and light green parts, sliced and washed",
+      "amount": "600 g"
+    },
+    {
+      "name": "Floury potatoes, peeled and diced",
+      "amount": "400 g"
+    },
+    {
+      "name": "Onion, chopped",
+      "amount": "150 g"
+    },
+    {
+      "name": "Carrot, sliced",
+      "amount": "150 g"
+    },
+    {
+      "name": "Cannellini beans, drained (2 tins of 400 g)",
+      "amount": "480 g"
+    },
+    {
+      "name": "Chicken stock",
+      "amount": "1500 ml"
+    },
+    {
+      "name": "Butter",
+      "amount": "10 g"
+    },
+    {
+      "name": "Olive oil",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Parmesan, finely grated",
+      "amount": "40 g"
+    },
+    {
+      "name": "Fresh thyme sprigs",
+      "amount": "4"
+    },
+    {
+      "name": "Bay leaf",
+      "amount": "1"
+    },
+    {
+      "name": "Lemon juice",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Nutmeg, grated",
+      "amount": "1/4 tsp"
+    },
+    {
+      "name": "Salt and white pepper",
+      "amount": "to taste"
+    },
+    {
+      "name": "Skyr (Matthias only, 100 g per night)",
+      "amount": "200 g"
+    }
   ],
   "steps": [
     {
