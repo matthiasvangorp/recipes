@@ -1,0 +1,127 @@
+{
+  "title": "Scampi & Pork Tenderloin Smoky Basmati Pan",
+  "description": "One-pan smoky tomato basmati with scampi, seared pork tenderloin, red pepper and peas. Hob only, very little garlic.",
+  "planned": "2026-12-14",
+  "cooked": null,
+  "totalMinutes": 40,
+  "tags": [
+    "seafood",
+    "pork",
+    "hob",
+    "one-pan"
+  ],
+  "macros": {
+    "matthias": {
+      "kcal": 975,
+      "protein": 90,
+      "carbs": 105,
+      "fat": 19
+    },
+    "partner": {
+      "kcal": 600,
+      "protein": 59,
+      "carbs": 60,
+      "fat": 11
+    }
+  },
+  "ingredients": [
+    {
+      "name": "Frozen scampi, raw and peeled",
+      "amount": "300 g"
+    },
+    {
+      "name": "Pork tenderloin (varkenshaasje), cut into 2–3 cm pieces",
+      "amount": "350 g"
+    },
+    {
+      "name": "Basmati rice, uncooked",
+      "amount": "150 g"
+    },
+    {
+      "name": "Chicken stock, hot",
+      "amount": "375 ml"
+    },
+    {
+      "name": "Onion, finely chopped",
+      "amount": "1 (~150 g)"
+    },
+    {
+      "name": "Red pepper, sliced",
+      "amount": "1 (~150 g)"
+    },
+    {
+      "name": "Passata",
+      "amount": "200 g"
+    },
+    {
+      "name": "Frozen peas",
+      "amount": "100 g"
+    },
+    {
+      "name": "Olive oil",
+      "amount": "20 ml"
+    },
+    {
+      "name": "Smoked paprika",
+      "amount": "1½ tsp"
+    },
+    {
+      "name": "Saffron (or ¼ tsp turmeric), optional",
+      "amount": "1 pinch"
+    },
+    {
+      "name": "Small garlic clove, grated (optional)",
+      "amount": "1"
+    },
+    {
+      "name": "Lemon, in wedges",
+      "amount": "1"
+    },
+    {
+      "name": "Fresh parsley, chopped (optional)",
+      "amount": "5 g"
+    },
+    {
+      "name": "Salt",
+      "amount": "1 tsp"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Thaw scampi and rinse rice",
+      "minutes": 25,
+      "text": "Put the scampi in a sealed bag and submerge in cold water for 20–30 min (or thaw overnight in the fridge). Drain and pat dry. Rinse the basmati until the water runs clear and drain well. If using saffron, crumble it into 50 ml of the hot stock to steep."
+    },
+    {
+      "title": "Sear the pork",
+      "minutes": 4,
+      "text": "Season the pork with ½ tsp salt and ½ tsp smoked paprika. Heat 10 ml olive oil in a wide pan with a lid over high heat and sear the pork for 3–4 min until browned on the outside. It should still be pink inside. Lift out onto a plate."
+    },
+    {
+      "title": "Soften the veg",
+      "minutes": 8,
+      "text": "Add the remaining 10 ml olive oil, the onion and the red pepper. Cook over medium heat for 6–8 min until soft. Stir in the garlic (if using) and the remaining 1 tsp smoked paprika for 30 seconds. If using turmeric instead of saffron, add it now."
+    },
+    {
+      "title": "Tomato and rice",
+      "minutes": 3,
+      "text": "Add the passata and cook for 2–3 min until slightly thickened. Stir in the rinsed rice for 30 seconds."
+    },
+    {
+      "title": "Simmer covered",
+      "minutes": 10,
+      "text": "Pour in all 375 ml hot stock (including any saffron stock) and season with the remaining ½ tsp salt. Bring to the boil, put the lid on, turn the heat to low and simmer for 10 min without stirring. Keep the pork aside for now."
+    },
+    {
+      "title": "Add pork, scampi and peas",
+      "minutes": 6,
+      "text": "Scatter the peas over the rice. Press the seared pork (with its juices) and the scampi into the surface. Cover again and cook on low for 5–6 min, until the scampi are pink and opaque all the way through, the pork reaches at least 63 °C in the centre and the rice is tender. If it looks dry, add a splash of water."
+    },
+    {
+      "title": "Rest, finish and split",
+      "minutes": 5,
+      "text": "Take off the heat and rest, covered, for 5 min. Fluff with a fork, scatter with parsley and serve with lemon wedges. Matthias: ≈60% of the scampi and pork (≈180 g scampi, ≈210 g pork) with about two-thirds of the rice. Nyuszika: the rest."
+    }
+  ],
+  "notes": "Made to use up frozen scampi and pantry basmati before a trip. If the tenderloin is 400–450 g, use all of it: Matthias goes to ≈95 g protein for about 25 kcal more. Shell-on scampi: you need about 450 g to get 300 g peeled."
+}
