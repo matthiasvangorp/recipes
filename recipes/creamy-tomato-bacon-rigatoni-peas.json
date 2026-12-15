@@ -1,0 +1,116 @@
+{
+  "title": "Creamy Tomato & Crispy Bacon Rigatoni with Peas",
+  "description": "Rich rosé-sauce pasta that uses up a whole pack of bacon cubes, cooking cream and passata in one pan. Hob only, no garlic.",
+  "planned": "2026-12-15",
+  "cooked": null,
+  "totalMinutes": 35,
+  "tags": [
+    "pork",
+    "pasta",
+    "hob",
+    "one-pan",
+    "leftovers"
+  ],
+  "macros": {
+    "matthias": {
+      "kcal": 1800,
+      "protein": 80,
+      "carbs": 150,
+      "fat": 95
+    },
+    "partner": {
+      "kcal": 1200,
+      "protein": 55,
+      "carbs": 100,
+      "fat": 63
+    }
+  },
+  "ingredients": [
+    {
+      "name": "Bacon cubes (thawed if frozen)",
+      "amount": "500 g"
+    },
+    {
+      "name": "Rigatoni or penne, dry",
+      "amount": "300 g"
+    },
+    {
+      "name": "Passata",
+      "amount": "300 ml"
+    },
+    {
+      "name": "Cooking cream (főzőtejszín)",
+      "amount": "200 ml"
+    },
+    {
+      "name": "Onion, finely chopped",
+      "amount": "1 medium"
+    },
+    {
+      "name": "Frozen peas",
+      "amount": "150 g"
+    },
+    {
+      "name": "Parmesan, finely grated",
+      "amount": "40 g"
+    },
+    {
+      "name": "Chilli flakes",
+      "amount": "½ tsp"
+    },
+    {
+      "name": "Dried oregano",
+      "amount": "½ tsp"
+    },
+    {
+      "name": "Salt, for the pasta water",
+      "amount": "1 tbsp"
+    },
+    {
+      "name": "Black pepper",
+      "amount": "½ tsp"
+    },
+    {
+      "name": "Fresh basil leaves (optional)",
+      "amount": "10 g"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Crisp the bacon",
+      "minutes": 12,
+      "text": "Put the bacon cubes in a large cold frying pan or sauté pan, then turn the heat to medium. Cook for 10–12 min, stirring now and then, until the fat has rendered and the cubes are golden and crisp. Lift the bacon out with a slotted spoon onto a plate. Pour off all but about 2 tbsp of the fat."
+    },
+    {
+      "title": "Boil the water",
+      "minutes": 5,
+      "text": "While the bacon cooks, bring about 3 litres of water to the boil in a large pot and add 1 tbsp salt."
+    },
+    {
+      "title": "Soften the onion",
+      "minutes": 5,
+      "text": "In the bacon fat left in the pan, cook the onion over medium heat for 5 min until soft and translucent. Stir in the chilli flakes and oregano for the last 30 seconds."
+    },
+    {
+      "title": "Simmer the sauce and cook the pasta",
+      "minutes": 10,
+      "text": "Pour in the passata, stir and simmer gently for 10 min so it thickens slightly. Meanwhile, cook the pasta in the boiling water for 1 min less than the packet time (usually 10–11 min). Scoop out about 150 ml of the starchy pasta water before draining."
+    },
+    {
+      "title": "Add cream and peas",
+      "minutes": 3,
+      "text": "Stir the cooking cream into the tomato sauce, then add the peas straight from frozen. Simmer for 3 min until the peas are cooked and the sauce is a creamy pink."
+    },
+    {
+      "title": "Toss it all together",
+      "minutes": 2,
+      "text": "Add the drained pasta and most of the crispy bacon (keep a handful back for the top) to the sauce. Toss over low heat for 2 min, adding splashes of the reserved pasta water until the sauce coats the pasta glossily. Take off the heat and stir in half the parmesan and the black pepper."
+    },
+    {
+      "title": "Serve and split",
+      "minutes": 1,
+      "text": "Matthias: about 60% of the pasta. Nyuszika: the rest. Top with the reserved bacon, the remaining parmesan and torn basil."
+    }
+  ],
+  "notes": "Last home-cooked dinner before a two-month trip, made to clear the fridge and freezer, so macros are rough and way over the usual targets. The bacon is salty: taste before seasoning the sauce. 350 g bacon is still plenty if you'd rather keep some in the freezer."
+}
